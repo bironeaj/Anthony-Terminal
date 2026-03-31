@@ -1,0 +1,72 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "copyOnSelect": true,
+    "copyFormatting": "none",
+    "profiles": {
+        "defaults": {
+            "font": {
+                "face": "JetBrainsMono Nerd Font",
+                "size": 14
+            },
+            "padding": "8",
+            "colorScheme": "Catppuccin Mocha",
+            "scrollbarState": "hidden",
+            "historySize": 10000
+        },
+        "list": [
+            {
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "name": "PowerShell 7",
+                "source": "Windows.Terminal.PowershellCore",
+                "hidden": false
+            },
+            {
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "name": "Windows PowerShell",
+                "hidden": true
+            },
+            {
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "name": "Command Prompt",
+                "hidden": true
+            }
+        ]
+    },
+    "schemes": [
+        {
+            "name": "Catppuccin Mocha",
+            "cursorColor": "#f5e0dc",
+            "selectionBackground": "#585b70",
+            "background": "#1e1e2e",
+            "foreground": "#cdd6f4",
+            "black": "#45475a",
+            "red": "#f38ba8",
+            "green": "#a6e3a1",
+            "yellow": "#f9e2af",
+            "blue": "#89b4fa",
+            "purple": "#cba6f7",
+            "cyan": "#94e2d5",
+            "white": "#bac2de",
+            "brightBlack": "#585b70",
+            "brightRed": "#f38ba8",
+            "brightGreen": "#a6e3a1",
+            "brightYellow": "#f9e2af",
+            "brightBlue": "#89b4fa",
+            "brightPurple": "#cba6f7",
+            "brightCyan": "#94e2d5",
+            "brightWhite": "#a6adc8"
+        }
+    ],
+    "actions": [
+        { "command": { "action": "copy", "singleLine": false }, "keys": "ctrl+shift+c" },
+        { "command": "paste", "keys": "ctrl+shift+v" },
+        { "command": "find", "keys": "ctrl+shift+f" },
+        { "command": { "action": "splitPane", "split": "auto", "splitMode": "duplicate" }, "keys": "alt+shift+d" },
+        { "command": "newTab", "keys": "ctrl+shift+t" },
+        { "command": "closeTab", "keys": "ctrl+shift+w" },
+        { "command": { "action": "nextTab" }, "keys": "ctrl+tab" },
+        { "command": { "action": "prevTab" }, "keys": "ctrl+shift+tab" }
+    ]
+}
