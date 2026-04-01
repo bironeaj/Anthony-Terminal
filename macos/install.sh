@@ -36,6 +36,7 @@ symlink() {
 copy_file() {
     local src="$1" dest="$2"
     backup_if_exists "$dest"
+    mkdir -p "$(dirname "$dest")"
     cp "$src" "$dest"
     info "Copied $(basename "$dest")"
 }
@@ -58,7 +59,7 @@ if ! command -v starship &>/dev/null; then
     MISSING=1
 fi
 
-if ! ls ~/Library/Fonts/JetBrainsMonoNerdFont* &>/dev/null 2>&1; then
+if ! ls ~/Library/Fonts/JetBrainsMonoNerdFont* &>/dev/null; then
     error "JetBrains Mono Nerd Font not found. Install: brew install --cask font-jetbrains-mono-nerd-font"
     MISSING=1
 fi
