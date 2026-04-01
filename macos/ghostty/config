@@ -1,0 +1,16 @@
+# Ghostty — optimized for Claude Code
+# Reload: Cmd+Shift+,
+
+# Theme & Font
+theme = Catppuccin Mocha
+font-family = JetBrainsMono Nerd Font
+font-size = 14
+
+# Window
+window-padding-x = 8
+window-padding-y = 4
+macos-titlebar-style = tabs
+
+# Behavior
+mouse-hide-while-typing = true
+macos-option-as-alt = true

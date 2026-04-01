@@ -1,0 +1,60 @@
+# Starship Prompt — Cross-platform (macOS + Windows)
+# Colors aligned with Catppuccin Mocha
+
+format = """
+$directory\
+$git_branch\
+$git_status\
+$nodejs\
+$python\
+$rust\
+$cmd_duration\
+$line_break\
+$character"""
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+style = "bold #89b4fa"
+
+[git_branch]
+format = "[$symbol$branch]($style) "
+symbol = " "
+style = "#cba6f7"
+
+[git_status]
+format = '([$all_status$ahead_behind]($style) )'
+style = "#f9e2af"
+
+[nodejs]
+format = "[$symbol($version)]($style) "
+symbol = " "
+style = "#a6e3a1"
+
+[python]
+format = "[$symbol($version)]($style) "
+symbol = " "
+style = "#f9e2af"
+
+[rust]
+format = "[$symbol($version)]($style) "
+symbol = " "
+style = "#f38ba8"
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration]($style) "
+style = "#585b70"
+
+[character]
+success_symbol = "[❯](bold #a6e3a1)"
+error_symbol = "[❯](bold #f38ba8)"
+
+[username]
+disabled = true
+
+[hostname]
+disabled = true
+
+[package]
+disabled = true
